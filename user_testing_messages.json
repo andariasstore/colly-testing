@@ -1318,5 +1318,35 @@
     "user_testing_id": "USER-022",
     "content": "Sama, tidak ada lagi yang perlu kuubah untuk saat ini.",
     "created_at": "2026-12-05T22:36:00+08:00"
+  },
+  {
+    "id": "MSG-221",
+    "user_testing_id": "USER-003",
+    "content": "Aku baru membaca diskusi ini. Bagian mana dari ketentuannya yang perlu diperhatikan?",
+    "created_at": "2026-12-05T22:37:00+08:00"
+  },
+  {
+    "id": "MSG-222",
+    "user_testing_id": "USER-011",
+    "content": "Menurutku sebaiknya mulai dari syarat peserta dan periode yang tertulis.",
+    "created_at": "2026-12-05T22:38:00+08:00"
+  },
+  {
+    "id": "MSG-223",
+    "user_testing_id": "USER-007",
+    "content": "Benar, aku akan mencocokkannya lagi dengan informasi di postingan utama.",
+    "created_at": "2026-12-05T22:39:00+08:00"
+  },
+  {
+    "id": "MSG-224",
+    "user_testing_id": "USER-017",
+    "content": "Kalau ada perubahan, lebih baik kita merujuk ke pengumuman dari sumber yang sama.",
+    "created_at": "2026-12-05T22:40:00+08:00"
+  },
+  {
+    "id": "MSG-225",
+    "user_testing_id": "USER-014",
+    "content": "Setuju. Dengan begitu percakapannya tetap jelas dan tidak berdasarkan perkiraan.",
+    "created_at": "2026-12-05T22:41:00+08:00"
   }
 ]
