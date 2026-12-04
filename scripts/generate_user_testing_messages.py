@@ -75,7 +75,7 @@ def main():
             raise ValueError(f"Referensi pengguna tidak valid pada {message.get('id')}.")
 
     latest = max(
-        (datetime.fromisoformat(item["created_at"]) for item in messages),
+        (datetime.fromisoformat(item["time"]) for item in messages),
         default=datetime.now(LOCAL_TZ) - timedelta(minutes=1),
     )
     now = datetime.now(LOCAL_TZ)
@@ -86,15 +86,15 @@ def main():
     next_number = next_message_number(messages)
 
     for index, (user, content) in enumerate(zip(selected_users, chain)):
-        created_at = first_timestamp + timedelta(minutes=index)
+        time = first_timestamp + timedelta(minutes=index)
         messages.append({
             "id": f"MSG-{next_number + index:03d}",
             "user_testing_id": user["id"],
             "content": content,
-            "created_at": created_at.isoformat(timespec="seconds"),
+            "time": time.isoformat(timespec="seconds"),
         })
 
-    messages.sort(key=lambda item: datetime.fromisoformat(item["created_at"]))
+    messages.sort(key=lambda item: datetime.fromisoformat(item["time"]))
 
     with MESSAGES_FILE.open("w", encoding="utf-8", newline="\n") as file:
         json.dump(messages, file, ensure_ascii=False, indent=2)
