@@ -1,0 +1,14 @@
+[
+  {
+    "id": "USER-001",
+    "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Nurul%20Aisyah",
+    "winner_name": "Nurul Aisyah",
+    "location": "Makassar"
+  },
+  {
+    "id": "USER-002",
+    "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Ahmad%20Fadli",
+    "winner_name": "Ahmad Fadli",
+    "location": "Gowa"
+  }
+]
