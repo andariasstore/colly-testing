@@ -1348,5 +1348,365 @@
     "user_testing_id": "USER-014",
     "content": "Setuju. Dengan begitu percakapannya tetap jelas dan tidak berdasarkan perkiraan.",
     "time": "11:26"
+  },
+  {
+    "id": "MSG-226",
+    "user_testing_id": "USER-001",
+    "content": "Kalau sudah membaca syaratnya, sebaiknya simpan juga tautan halaman resminya.",
+    "time": "11:30"
+  },
+  {
+    "id": "MSG-227",
+    "user_testing_id": "USER-002",
+    "content": "Aku sudah menyimpan tautannya supaya bisa kubuka lagi dengan mudah.",
+    "time": "11:34"
+  },
+  {
+    "id": "MSG-228",
+    "user_testing_id": "USER-003",
+    "content": "Bagus, jadi kalau ada pembaruan kita tidak perlu mencari dari awal.",
+    "time": "11:39"
+  },
+  {
+    "id": "MSG-229",
+    "user_testing_id": "USER-004",
+    "content": "Aku tadi menemukan bagian periode pelaksanaan di halaman informasi.",
+    "time": "11:41"
+  },
+  {
+    "id": "MSG-230",
+    "user_testing_id": "USER-005",
+    "content": "Bagian itu penting, terutama untuk memastikan kapan pendaftaran berakhir.",
+    "time": "11:46"
+  },
+  {
+    "id": "MSG-231",
+    "user_testing_id": "USER-006",
+    "content": "Betul, jangan sampai salah mengira tanggal penutupan.",
+    "time": "11:47"
+  },
+  {
+    "id": "MSG-232",
+    "user_testing_id": "USER-007",
+    "content": "Aku juga mencatat tanggalnya agar tidak terlewat.",
+    "time": "11:52"
+  },
+  {
+    "id": "MSG-233",
+    "user_testing_id": "USER-008",
+    "content": "Apakah semua langkah harus dilakukan sebelum periode berakhir?",
+    "time": "11:57"
+  },
+  {
+    "id": "MSG-234",
+    "user_testing_id": "USER-009",
+    "content": "Sejauh yang tertulis, ikuti urutan langkah yang dijelaskan di pengumuman.",
+    "time": "12:00"
+  },
+  {
+    "id": "MSG-235",
+    "user_testing_id": "USER-010",
+    "content": "Terima kasih, aku akan membaca bagian petunjuknya sekali lagi.",
+    "time": "12:05"
+  },
+  {
+    "id": "MSG-236",
+    "user_testing_id": "USER-011",
+    "content": "Aku sudah cek dan instruksinya cukup mudah dipahami.",
+    "time": "12:07"
+  },
+  {
+    "id": "MSG-237",
+    "user_testing_id": "USER-012",
+    "content": "Kalau ada bagian yang belum jelas, lebih baik tanyakan melalui kanal resmi.",
+    "time": "12:11"
+  },
+  {
+    "id": "MSG-238",
+    "user_testing_id": "USER-013",
+    "content": "Setuju, supaya jawabannya sesuai dengan ketentuan yang berlaku.",
+    "time": "12:16"
+  },
+  {
+    "id": "MSG-239",
+    "user_testing_id": "USER-014",
+    "content": "Aku juga menghindari informasi yang hanya beredar dari tangkapan layar.",
+    "time": "12:19"
+  },
+  {
+    "id": "MSG-240",
+    "user_testing_id": "USER-015",
+    "content": "Lebih aman membuka halaman sumber secara langsung.",
+    "time": "12:23"
+  },
+  {
+    "id": "MSG-241",
+    "user_testing_id": "USER-016",
+    "content": "Sudah kubuka lagi, informasinya masih sama.",
+    "time": "12:24"
+  },
+  {
+    "id": "MSG-242",
+    "user_testing_id": "USER-017",
+    "content": "Semoga jika ada perubahan, pengelola memperbarui halaman tersebut.",
+    "time": "12:29"
+  },
+  {
+    "id": "MSG-243",
+    "user_testing_id": "USER-018",
+    "content": "Aku akan memeriksanya nanti sebelum periode berakhir.",
+    "time": "12:31"
+  },
+  {
+    "id": "MSG-244",
+    "user_testing_id": "USER-019",
+    "content": "Pengingat di kalender membantu supaya tidak lupa.",
+    "time": "12:35"
+  },
+  {
+    "id": "MSG-245",
+    "user_testing_id": "USER-020",
+    "content": "Benar, aku juga memasang pengingat untuk mengecek pengumuman.",
+    "time": "12:38"
+  },
+  {
+    "id": "MSG-246",
+    "user_testing_id": "USER-021",
+    "content": "Apakah bukti partisipasi perlu disimpan setelah semua langkah selesai?",
+    "time": "12:43"
+  },
+  {
+    "id": "MSG-247",
+    "user_testing_id": "USER-022",
+    "content": "Menurutku simpan catatan pribadi saja dan ikuti instruksi resmi.",
+    "time": "12:47"
+  },
+  {
+    "id": "MSG-248",
+    "user_testing_id": "USER-001",
+    "content": "Jangan membagikan data pribadi di kolom komentar ya.",
+    "time": "12:49"
+  },
+  {
+    "id": "MSG-249",
+    "user_testing_id": "USER-002",
+    "content": "Setuju, informasi pribadi sebaiknya tetap dijaga.",
+    "time": "12:54"
+  },
+  {
+    "id": "MSG-250",
+    "user_testing_id": "USER-003",
+    "content": "Aku hanya menyimpan tautan dan tanggal pentingnya.",
+    "time": "12:57"
+  },
+  {
+    "id": "MSG-251",
+    "user_testing_id": "USER-004",
+    "content": "Bagus, itu sudah cukup untuk memudahkan pengecekan.",
+    "time": "13:01"
+  },
+  {
+    "id": "MSG-252",
+    "user_testing_id": "USER-005",
+    "content": "Kalau ada pesan yang meminta data sensitif, sebaiknya jangan langsung diberikan.",
+    "time": "13:02"
+  },
+  {
+    "id": "MSG-253",
+    "user_testing_id": "USER-006",
+    "content": "Benar, pastikan permintaan berasal dari kanal resmi.",
+    "time": "13:07"
+  },
+  {
+    "id": "MSG-254",
+    "user_testing_id": "USER-007",
+    "content": "Aku akan lebih teliti memeriksa alamat halaman sebelum mengisi apa pun.",
+    "time": "13:11"
+  },
+  {
+    "id": "MSG-255",
+    "user_testing_id": "USER-008",
+    "content": "Itu kebiasaan baik untuk menghindari tautan yang keliru.",
+    "time": "13:13"
+  },
+  {
+    "id": "MSG-256",
+    "user_testing_id": "USER-009",
+    "content": "Diskusinya membantu karena banyak yang saling mengingatkan.",
+    "time": "13:16"
+  },
+  {
+    "id": "MSG-257",
+    "user_testing_id": "USER-010",
+    "content": "Aku jadi tahu bagian mana yang perlu kubaca kembali.",
+    "time": "13:21"
+  },
+  {
+    "id": "MSG-258",
+    "user_testing_id": "USER-011",
+    "content": "Terutama syarat peserta dan ketentuan periode.",
+    "time": "13:25"
+  },
+  {
+    "id": "MSG-259",
+    "user_testing_id": "USER-012",
+    "content": "Aku sudah mencocokkan keduanya dengan informasi utama.",
+    "time": "13:26"
+  },
+  {
+    "id": "MSG-260",
+    "user_testing_id": "USER-013",
+    "content": "Kalau ada pertanyaan baru, kita bisa merujuk ke bagian FAQ.",
+    "time": "13:31"
+  },
+  {
+    "id": "MSG-261",
+    "user_testing_id": "USER-014",
+    "content": "Aku menemukan jawabannya di penjelasan yang tersedia.",
+    "time": "13:34"
+  },
+  {
+    "id": "MSG-262",
+    "user_testing_id": "USER-015",
+    "content": "Terima kasih sudah memberi tahu letak informasinya.",
+    "time": "13:38"
+  },
+  {
+    "id": "MSG-263",
+    "user_testing_id": "USER-016",
+    "content": "Sama-sama, semoga peserta lain juga terbantu.",
+    "time": "13:40"
+  },
+  {
+    "id": "MSG-264",
+    "user_testing_id": "USER-017",
+    "content": "Aku akan membagikan tautan sumbernya, bukan menyalin kabar yang belum pasti.",
+    "time": "13:45"
+  },
+  {
+    "id": "MSG-265",
+    "user_testing_id": "USER-018",
+    "content": "Pilihan yang tepat supaya tidak menimbulkan salah paham.",
+    "time": "13:49"
+  },
+  {
+    "id": "MSG-266",
+    "user_testing_id": "USER-019",
+    "content": "Sepertinya semua poin yang kutanyakan sudah terjawab.",
+    "time": "13:52"
+  },
+  {
+    "id": "MSG-267",
+    "user_testing_id": "USER-020",
+    "content": "Aku juga sudah selesai memeriksa instruksi dari awal.",
+    "time": "13:53"
+  },
+  {
+    "id": "MSG-268",
+    "user_testing_id": "USER-021",
+    "content": "Jangan lupa perhatikan kemungkinan pembaruan sebelum batas akhir.",
+    "time": "13:58"
+  },
+  {
+    "id": "MSG-269",
+    "user_testing_id": "USER-022",
+    "content": "Sudah, aku akan mengecek halaman yang sama secara berkala.",
+    "time": "14:02"
+  },
+  {
+    "id": "MSG-270",
+    "user_testing_id": "USER-001",
+    "content": "Kalau tidak ada perubahan, kita cukup mengikuti ketentuan yang sudah tertulis.",
+    "time": "14:04"
+  },
+  {
+    "id": "MSG-271",
+    "user_testing_id": "USER-002",
+    "content": "Benar, tidak perlu membuat perkiraan sendiri.",
+    "time": "14:07"
+  },
+  {
+    "id": "MSG-272",
+    "user_testing_id": "USER-003",
+    "content": "Aku sudah menandai bagian penting untuk dibaca lagi nanti.",
+    "time": "14:12"
+  },
+  {
+    "id": "MSG-273",
+    "user_testing_id": "USER-004",
+    "content": "Catatan itu akan membantu kalau perlu memastikan detailnya.",
+    "time": "14:16"
+  },
+  {
+    "id": "MSG-274",
+    "user_testing_id": "USER-005",
+    "content": "Semoga informasi untuk semua peserta tetap konsisten.",
+    "time": "14:17"
+  },
+  {
+    "id": "MSG-275",
+    "user_testing_id": "USER-006",
+    "content": "Aku juga berharap pengumuman berikutnya disampaikan dengan jelas.",
+    "time": "14:22"
+  },
+  {
+    "id": "MSG-276",
+    "user_testing_id": "USER-007",
+    "content": "Sambil menunggu, aku akan memastikan tidak ada langkah yang tertinggal.",
+    "time": "14:25"
+  },
+  {
+    "id": "MSG-277",
+    "user_testing_id": "USER-008",
+    "content": "Sudah kuperiksa satu per satu dan semuanya sesuai petunjuk.",
+    "time": "14:29"
+  },
+  {
+    "id": "MSG-278",
+    "user_testing_id": "USER-009",
+    "content": "Bagus, lebih baik teliti daripada terburu-buru.",
+    "time": "14:31"
+  },
+  {
+    "id": "MSG-279",
+    "user_testing_id": "USER-010",
+    "content": "Aku setuju, terutama saat memeriksa tanggal dan persyaratan.",
+    "time": "14:36"
+  },
+  {
+    "id": "MSG-280",
+    "user_testing_id": "USER-011",
+    "content": "Terima kasih untuk diskusi yang tetap tertib.",
+    "time": "14:40"
+  },
+  {
+    "id": "MSG-281",
+    "user_testing_id": "USER-012",
+    "content": "Semoga semua peserta mendapatkan informasi dari sumber yang sama.",
+    "time": "14:43"
+  },
+  {
+    "id": "MSG-282",
+    "user_testing_id": "USER-013",
+    "content": "Aku akan tetap memantau halaman pengumuman.",
+    "time": "14:48"
+  },
+  {
+    "id": "MSG-283",
+    "user_testing_id": "USER-014",
+    "content": "Kalau ada kabar baru, mari verifikasi dulu sebelum membagikannya.",
+    "time": "14:52"
+  },
+  {
+    "id": "MSG-284",
+    "user_testing_id": "USER-015",
+    "content": "Setuju, sumber resmi tetap menjadi acuan utama.",
+    "time": "14:54"
+  },
+  {
+    "id": "MSG-285",
+    "user_testing_id": "USER-016",
+    "content": "Sepertinya tidak ada lagi yang perlu kutanyakan untuk sekarang.",
+    "time": "14:59"
   }
 ]
