@@ -10,5 +10,35 @@
     "user_testing_id": "USER-002",
     "content": "Tidak menyangka bisa mendapatkan hadiah ini. Prosesnya mudah dan menyenangkan. Terima kasih banyak!",
     "created_at": "2026-12-04T14:30:00+08:00"
+  },
+  {
+    "id": "MSG-003",
+    "user_testing_id": "USER-003",
+    "content": "Senang sekali akhirnya terpilih menjadi pemenang. Terima kasih sudah mengadakan giveaway yang menyenangkan!",
+    "created_at": "2026-12-05T09:15:00+08:00"
+  },
+  {
+    "id": "MSG-004",
+    "user_testing_id": "USER-004",
+    "content": "Hadiah ini benar-benar menjadi kejutan yang menyenangkan. Semoga giveaway berikutnya semakin sukses!",
+    "created_at": "2026-12-05T09:45:00+08:00"
+  },
+  {
+    "id": "MSG-005",
+    "user_testing_id": "USER-005",
+    "content": "Terima kasih atas hadiahnya. Saya senang bisa ikut berpartisipasi dan menjadi salah satu pemenang.",
+    "created_at": "2026-12-05T10:20:00+08:00"
+  },
+  {
+    "id": "MSG-006",
+    "user_testing_id": "USER-006",
+    "content": "Pengalaman mengikuti giveaway ini seru sekali. Terima kasih untuk kesempatan dan apresiasinya!",
+    "created_at": "2026-12-05T11:05:00+08:00"
+  },
+  {
+    "id": "MSG-007",
+    "user_testing_id": "USER-007",
+    "content": "Alhamdulillah, hadiah sudah diterima. Terima kasih banyak, semoga semakin banyak yang ikut merasakan kebahagiaan ini.",
+    "created_at": "2026-12-05T11:40:00+08:00"
   }
 ]
