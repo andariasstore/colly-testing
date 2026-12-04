@@ -3,132 +3,132 @@
     "id": "USER-001",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Nurul%20Aisyah",
     "winner_name": "Nurul Aisyah",
-    "location": "Makassar"
+    "location": "Jakarta"
   },
   {
     "id": "USER-002",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Ahmad%20Fadli",
     "winner_name": "Ahmad Fadli",
-    "location": "Gowa"
+    "location": "Medan"
   },
   {
     "id": "USER-003",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Siti%20Rahma",
     "winner_name": "Siti Rahma",
-    "location": "Maros"
+    "location": "Bandung"
   },
   {
     "id": "USER-004",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Muhammad%20Rizky",
     "winner_name": "Muhammad Rizky",
-    "location": "Parepare"
+    "location": "Palembang"
   },
   {
     "id": "USER-005",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Dewi%20Anggraini",
     "winner_name": "Dewi Anggraini",
-    "location": "Palopo"
+    "location": "Surabaya"
   },
   {
     "id": "USER-006",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Andi%20Pratama",
     "winner_name": "Andi Pratama",
-    "location": "Bone"
+    "location": "Padang"
   },
   {
     "id": "USER-007",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Nur%20Fadilah",
     "winner_name": "Nur Fadilah",
-    "location": "Takalar"
+    "location": "Semarang"
   },
   {
     "id": "USER-008",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Ilham%20Saputra",
     "winner_name": "Ilham Saputra",
-    "location": "Kendari"
+    "location": "Pekanbaru"
   },
   {
     "id": "USER-009",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Putri%20Lestari",
     "winner_name": "Putri Lestari",
-    "location": "Parepare"
+    "location": "Yogyakarta"
   },
   {
     "id": "USER-010",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Fajar%20Ramadhan",
     "winner_name": "Fajar Ramadhan",
-    "location": "Bulukumba"
+    "location": "Bandar Lampung"
   },
   {
     "id": "USER-011",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Andi%20Maharani",
     "winner_name": "Andi Maharani",
-    "location": "Soppeng"
+    "location": "Malang"
   },
   {
     "id": "USER-012",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Rian%20Kurniawan",
     "winner_name": "Rian Kurniawan",
-    "location": "Manado"
+    "location": "Jambi"
   },
   {
     "id": "USER-013",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Fitri%20Handayani",
     "winner_name": "Fitri Handayani",
-    "location": "Palangkaraya"
+    "location": "Solo"
   },
   {
     "id": "USER-014",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Arif%20Setiawan",
     "winner_name": "Arif Setiawan",
-    "location": "Balikpapan"
+    "location": "Bengkulu"
   },
   {
     "id": "USER-015",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Melati%20Putri",
     "winner_name": "Melati Putri",
-    "location": "Banjarmasin"
+    "location": "Bogor"
   },
   {
     "id": "USER-016",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Bayu%20Prakoso",
     "winner_name": "Bayu Prakoso",
-    "location": "Surabaya"
+    "location": "Banda Aceh"
   },
   {
     "id": "USER-017",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Anisa%20Safitri",
     "winner_name": "Anisa Safitri",
-    "location": "Yogyakarta"
+    "location": "Depok"
   },
   {
     "id": "USER-018",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Rizal%20Maulana",
     "winner_name": "Rizal Maulana",
-    "location": "Bandung"
+    "location": "Cirebon"
   },
   {
     "id": "USER-019",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Vina%20Oktaviani",
     "winner_name": "Vina Oktaviani",
-    "location": "Jakarta"
+    "location": "Bekasi"
   },
   {
     "id": "USER-020",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Agus%20Salim",
     "winner_name": "Agus Salim",
-    "location": "Denpasar"
+    "location": "Tangerang"
   },
   {
     "id": "USER-021",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Rina%20Permata",
     "winner_name": "Rina Permata",
-    "location": "Mataram"
+    "location": "Serang"
   },
   {
     "id": "USER-022",
     "avatar": "https://api.dicebear.com/9.x/adventurer/svg?seed=Hendra%20Wijaya",
     "winner_name": "Hendra Wijaya",
-    "location": "Palu"
+    "location": "Tasikmalaya"
   }
 ]
